@@ -1,0 +1,14 @@
+C:\Users\admin\Desktop\csharp\Ciag\bin\Debug\net9.0\Ciag.exe
+C:\Users\admin\Desktop\csharp\Ciag\bin\Debug\net9.0\Ciag.deps.json
+C:\Users\admin\Desktop\csharp\Ciag\bin\Debug\net9.0\Ciag.runtimeconfig.json
+C:\Users\admin\Desktop\csharp\Ciag\bin\Debug\net9.0\Ciag.dll
+C:\Users\admin\Desktop\csharp\Ciag\bin\Debug\net9.0\Ciag.pdb
+C:\Users\admin\Desktop\csharp\Ciag\obj\Debug\net9.0\Ciag.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Desktop\csharp\Ciag\obj\Debug\net9.0\Ciag.AssemblyInfoInputs.cache
+C:\Users\admin\Desktop\csharp\Ciag\obj\Debug\net9.0\Ciag.AssemblyInfo.cs
+C:\Users\admin\Desktop\csharp\Ciag\obj\Debug\net9.0\Ciag.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\csharp\Ciag\obj\Debug\net9.0\Ciag.dll
+C:\Users\admin\Desktop\csharp\Ciag\obj\Debug\net9.0\refint\Ciag.dll
+C:\Users\admin\Desktop\csharp\Ciag\obj\Debug\net9.0\Ciag.pdb
+C:\Users\admin\Desktop\csharp\Ciag\obj\Debug\net9.0\Ciag.genruntimeconfig.cache
+C:\Users\admin\Desktop\csharp\Ciag\obj\Debug\net9.0\ref\Ciag.dll
